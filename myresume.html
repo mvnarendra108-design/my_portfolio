@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARASU VENKATA NARENDRA | Personal Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            line-height: 1.6;
+        }
+        .navbar {
+            background: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        .navbar a:hover {
+            color: yellow;
+        }
+        .header {
+            background: url('https://via.placeholder.com/1200x300') no-repeat center;
+            background-size: cover;
+            color: silver; 
+            text-align: center;
+            padding: 80px 20px;
+        }
+        .header h1 {
+            font-size: 48px;
+            margin: 0;
+        }
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+        .about, .portfolio, .contact {
+            background: white;
+            margin: 20px auto;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+            max-width: 900px;
+        }
+        .about h2, .portfolio h2, .contact h2 {
+            color: #333;
+            border-bottom: 3px solid #ffcc00;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+        .about p, .contact p {
+            color: #555;
+        }
+        .education, .technical-skills, .strengths, .hobbies, .declaration {
+            text-align: left;
+            margin-top: 20px;
+        }
+        .education h3, .technical-skills h3, .strengths h3, .hobbies h3, .declaration h3 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .education ul, .technical-skills ul, .strengths ul, .hobbies ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .education li, .strengths li, .hobbies li {
+            background: #f9f9f9;
+            margin: 10px 0;
+            padding: 10px;
+            border-left: 5px solid #ffcc00;
+            border-radius: 5px;
+        }
+        .technical-skills ul {
+            list-style-type: disc;
+            padding-left: 40px;
+        }
+        .technical-skills li {
+            color: #555;
+            margin-bottom: 5px;
+        }
+        .portfolio img {
+            width: 200px;
+            height: 150px;
+            margin: 10px;
+            border-radius: 8px;
+        }
+        .footer {
+            background: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <div class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Header -->
+    <div class="header" id="home">
+        <h1>MARASU VENKATA NARENDRA</h1>
+        <p>Web Developer | MCA Graduate | Passionate Learner</p>
+    </div>
+
+    <!-- About Section -->
+    <div class="section about" id="about">
+        <h2>About Me</h2>
+        <p><strong>Profile Summary:</strong><br>
+        Master of Computer Applications (MCA) postgraduate seeking an innovative and challenging career in a growth-oriented organization. 
+        I aim to utilize my knowledge and skills effectively, contributing to the success of the organization while progressing in my career.
+        </p>
+
+        <p><strong>Objective:</strong><br>
+        To pursue a challenging career that will discover the potential in me.
+        </p>
+
+        <div class="education">
+            <h3>Education</h3>
+            <ul>
+                <li><strong>MCA</strong> – Pursuing (2025)<br>
+                    Seeking innovative opportunities to apply my knowledge in software and web development.
+                </li>
+                <li><strong>BCA</strong> – ANDHRA LOYOLA COLLEGE (2022–2025)<br>
+                    Percentage: <strong>67%</strong>
+                </li>
+                <li><strong>Intermediate</strong> – AP.MODEL SCHOOL AND COLLEGE (2020–2022)<br>
+                    Percentage: <strong>50.5%</strong>
+                </li>
+                <li><strong>Secondary School</strong> – AP.MODEL SCHOOL (2019–2020)<br>
+                    Successfully completed secondary education.
+                </li>
+            </ul>
+        </div>
+
+        <div class="technical-skills">
+            <h3>Technical Skills</h3>
+            <ul>
+                <li>C</li>
+                <li>Python</li>
+                <li>Java (Basics)</li>
+                <li>HTML</li>
+                <li>SQL</li>
+            </ul>
+        </div>
+
+        <div class="strengths">
+            <h3>Strengths & Weakness</h3>
+            <ul>
+                <li><strong>Strengths:</strong> Good in communication, soft skills, adapting new skills.</li>
+                <li><strong>Weakness:</strong> Impatience, but now I'm overcoming it.</li>
+            </ul>
+        </div>
+
+        <div class="hobbies">
+            <h3>Hobbies</h3>
+            <ul>
+                <li>Exploring the internet</li>
+                <li>Doing physical exercise</li>
+                <li>Playing physical games</li>
+            </ul>
+        </div>
+
+        <div class="declaration">
+            <h3>Declaration</h3>
+            <p>I hereby declare that the details furnished above in my resume are correct to the best of my knowledge and belief. 
+            I bear the responsibility of any error or mistake in the data if occur in the future.</p>
+        </div>
+    </div>
+
+    <!-- Portfolio Section -->
+    <div class="section portfolio" id="portfolio">
+        <h2>My Portfolio</h2>
+        <p>Here are some of my sample projects:</p>
+        <img src="https://via.placeholder.com/200" alt="Project 1">
+        <img src="https://via.placeholder.com/200" alt="Project 2">
+        <img src="https://via.placeholder.com/200" alt="Project 3">
+    </div>
+
+    <!-- Contact Section -->
+    <div class="section contact" id="contact">
+        <h2>Contact Me</h2>
+        <p><strong>Email:</strong> <a href="mailto:mvnarendra108@gmail.com">mvnarendra108@gmail.com</a></p>
+        <p><strong>Phone:</strong> +91 93929052122</p>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>&copy; 2025 MARASU VENKATA NARENDRA | All Rights Reserved</p>
+    </div>
+</body>
+</html>
